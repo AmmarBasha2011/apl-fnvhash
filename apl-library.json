@@ -1,20 +1,20 @@
 {
-  "name": "fnvhash",
-  "package": "fnvhash",
-  "version": "1.0.0",
-  "title": "مكتبة fnvhash — مكتبة fnvhash للغة APL للغة APL",
-  "description": "مكتبة fnvhash للغة APL. كلمات عربية للغة APL تلف حزمة fnvhash.",
-  "entry": "fnvhash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fnvhash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fnvhash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fnvhash"
+ "name": "fnvhash",
+ "package": "fnvhash",
+ "version": "1.0.0",
+ "title": "مكتبة fnvhash للغة APL",
+ "description": "مكتبة fnvhash للغة APL. كلمات عربية للغة APL تلف حزمة fnvhash.",
+ "entry": "fnvhash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fnvhash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fnvhash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fnvhash"
 }
