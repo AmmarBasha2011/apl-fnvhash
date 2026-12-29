@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة fnvhash للغة APL
 
 مكتبة fnvhash للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fnvhash`.
